@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-12T09:26:03.445Z",
+  "generatedAt": "2026-12-13T01:27:46.855Z",
   "issues": [
+    {
+      "slug": "kongens-rolle-nat-2026-0044",
+      "title": "Kongens Rolle",
+      "question": "Hva er kongens roller ovenfor folket, er det stortinget som bestemmer, selv om folket vil noe annet",
+      "status": "closed",
+      "deadline": null,
+      "geoLevel": "nation",
+      "municipalityName": "Hele Norge",
+      "countyName": "",
+      "participationCount": 0,
+      "interestTags": [
+        "naring-arbeid",
+        "natur-areal",
+        "samferdsel",
+        "kultur",
+        "ungdom",
+        "eldre",
+        "beredskap",
+        "skole-oppvekst",
+        "helse-omsorg"
+      ],
+      "heroSrc": "https://jkwymvdczukhtxjjjjiz.supabase.co/storage/v1/object/public/issue-media/issues/kongens-rolle-nat-2026-0044/hero-d2d530477c9e85f2.webp",
+      "heroAlt": "Kongens Rolle",
+      "formalParticipationCount": 0,
+      "pageUrl": "https://stemmeapp.no/saker/kongens-rolle-nat-2026-0044/",
+      "voteUrl": "https://voteapp.eu/saker/kongens-rolle-nat-2026-0044"
+    },
     {
       "slug": "frigjoring-og-folkestyre-nat-2026-0003",
       "title": "Frigjøring og folkestyre",
