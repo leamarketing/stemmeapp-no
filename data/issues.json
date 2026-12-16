@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:58:47.768Z",
+  "generatedAt": "2026-12-16T07:58:55.988Z",
   "issues": [
     {
       "slug": "kongens-rolle-nat-2026-0044",
@@ -37,7 +37,7 @@
       "geoLevel": "nation",
       "municipalityName": "Hele Norge",
       "countyName": "",
-      "participationCount": 1,
+      "participationCount": 2,
       "interestTags": [],
       "heroSrc": "https://jkwymvdczukhtxjjjjiz.supabase.co/storage/v1/object/public/issue-media/issues/frigjoring-og-folkestyre-nat-2026-0003/hero-550bd53c9c1fa169.webp",
       "heroAlt": "Frigjøring og folkestyre",
@@ -93,7 +93,7 @@
       "geoLevel": "nation",
       "municipalityName": "Hele Norge",
       "countyName": "",
-      "participationCount": 0,
+      "participationCount": 1,
       "interestTags": [
         "naring-arbeid"
       ],
@@ -196,7 +196,7 @@
       "geoLevel": "nation",
       "municipalityName": "Hele Norge",
       "countyName": "",
-      "participationCount": 0,
+      "participationCount": 1,
       "interestTags": [
         "helse-omsorg"
       ],
@@ -321,8 +321,8 @@
         "naring-arbeid",
         "helse-omsorg"
       ],
-      "heroSrc": "https://jkwymvdczukhtxjjjjiz.supabase.co/storage/v1/object/public/issue-media/issues/statsform-nat-2026-0030/hero-55da3093157b0225.webp",
-      "heroAlt": "Statsform",
+      "heroSrc": "/issues/statsform-konge-og-talerstol.jpg",
+      "heroAlt": "Norges konge i Stortinget til venstre, en talerstol med flagg til høyre.",
       "formalParticipationCount": 0,
       "pageUrl": "https://stemmeapp.no/saker/statsform-nat-2026-0030/",
       "voteUrl": "https://voteapp.eu/saker/statsform-nat-2026-0030"
