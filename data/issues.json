@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T19:39:53.776Z",
+  "generatedAt": "2026-12-20T22:53:22.659Z",
   "issues": [
     {
       "slug": "kongens-rolle-nat-2026-0044",
       "title": "Kongens Rolle",
       "question": "Hva er kongens roller ovenfor folket, er det stortinget som bestemmer, selv om folket vil noe annet",
-      "status": "closed",
-      "deadline": null,
+      "status": "open",
+      "deadline": "2027-03-20T19:47:19.239725+00:00",
       "geoLevel": "nation",
       "municipalityName": "Hele Norge",
       "countyName": "",
