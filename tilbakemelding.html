@@ -383,7 +383,7 @@
       function buildMailto(data) {
         var subject = "Tilbakemelding StemmeApp";
         var label = TYPE_LABEL[data.type] || "";
-        if (data.title) subject += ": " + (label ? label + " — " : "") + data.title;
+        if (data.title) subject += ": " + (label ? label + " - " : "") + data.title;
         var body = [
           "Type: " + (label || "(ikke valgt)"),
           "Tittel: " + data.title,
@@ -397,7 +397,7 @@
           "Sendt fra https://stemmeapp.no/tilbakemelding.html"
         ].join("\r\n");
         if (body.length > 1500) {
-          body = body.slice(0, 1400) + "\r\n… (teksten er forkortet — lim inn resten)";
+          body = body.slice(0, 1400) + "\r\n… (teksten er forkortet - lim inn resten)";
         }
         return "mailto:" + MAILBOX + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       }

@@ -1,4 +1,4 @@
-# StemmeApp.no — statisk forside
+# StemmeApp.no - statisk forside
 
 Lett HTML uten eksterne CSS/JS-bibliotek. Egnet for høy trafikk via GitHub Pages eller CDN.
 
@@ -7,7 +7,7 @@ Lett HTML uten eksterne CSS/JS-bibliotek. Egnet for høy trafikk via GitHub Page
 | Fil | Innhold |
 |-----|---------|
 | `index.html` | Landing: produkt, geografi, Deep Dive, tillit, Nordreisa-pilot |
-| `trust.html` | Trust Center — hva vi lover / ikke lover |
+| `trust.html` | Trust Center - hva vi lover / ikke lover |
 | `deep-dive-eksempel.html` | Illustrerende Deep Dive-case (Sandnes Fjord Camping / Nordreisa) |
 | `tilbakemelding.html` | Skjema for feil, forslag og andre funn |
 
@@ -16,7 +16,7 @@ Lett HTML uten eksterne CSS/JS-bibliotek. Egnet for høy trafikk via GitHub Page
 - Produktforklaring (nettside + app + Deep Dive)
 - Geografisk URL-struktur
 - Trust Center / sikkerhetsprinsipper (ID≠ballot, ingen live tally som standard)
-- Deep Dive-eksempel med porter 0–7, kunnskapskort og innholdshash
+- Deep Dive-eksempel med porter 0-7, kunnskapskort og innholdshash
 - Nordreisa-pilot
 
 ## GitHub Pages
@@ -45,4 +45,4 @@ Lett HTML uten eksterne CSS/JS-bibliotek. Egnet for høy trafikk via GitHub Page
 
 ## Merknad
 
-Ikke et offisielt valgsystem. Deep Dive-eksempelet er **illustrasjon** — ikke åpen avstemning.
+Ikke et offisielt valgsystem. Deep Dive-eksempelet er **illustrasjon** - ikke åpen avstemning.

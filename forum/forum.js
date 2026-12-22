@@ -111,7 +111,7 @@
       const count = data.posts.length;
       const summary = !count ? `Ingen treff på «${state.query}». Prøv et annet ord eller en kortere frase.`
         : page === 1 && !data.hasMore ? `${count} treff på «${state.query}».`
-        : `Treff ${(page - 1) * 20 + 1}–${(page - 1) * 20 + count} på «${state.query}».`;
+        : `Treff ${(page - 1) * 20 + 1}-${(page - 1) * 20 + count} på «${state.query}».`;
       $('#search-status').textContent = summary;
       if (!count) wrap.appendChild(el('p', 'empty', summary));
       data.posts.forEach(post => {

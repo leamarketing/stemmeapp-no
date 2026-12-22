@@ -176,8 +176,8 @@ function pageHtml(issue, participationEntry, participationCheckedAt) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="${esc(issue.question)} — offentlig saksside fra StemmeApp.no.">
-  <meta property="og:title" content="${esc(issue.title)} — StemmeApp.no">
+  <meta name="description" content="${esc(issue.question)} - offentlig saksside fra StemmeApp.no.">
+  <meta property="og:title" content="${esc(issue.title)} - StemmeApp.no">
   <meta property="og:description" content="${esc(issue.question)}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="${esc(canonical)}">
@@ -185,7 +185,7 @@ function pageHtml(issue, participationEntry, participationCheckedAt) {
   <link rel="canonical" href="${esc(canonical)}">
   <link rel="icon" href="/favicon.png">
   <link rel="stylesheet" href="/saker/sak.css">
-  <title>${esc(issue.title)} — StemmeApp.no</title>
+  <title>${esc(issue.title)} - StemmeApp.no</title>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="/"><img src="/favicon.png" alt=""><span>StemmeApp.no</span></a><a href="/saker/">Alle saker</a></div></header>
@@ -218,13 +218,13 @@ function pageHtml(issue, participationEntry, participationCheckedAt) {
   ${participationSection}
 
   <section id="kunnskap"><div class="wrap">
-    <div class="card"><div class="label">Deep Dive</div><h2>Hva er dokumentert — og hva vet vi fortsatt ikke?</h2><p>Dette er den publiserte kunnskapspakken som følger saken. StemmeApp anbefaler ikke hvilket alternativ du bør velge.</p></div>
+    <div class="card"><div class="label">Deep Dive</div><h2>Hva er dokumentert, og hva vet vi fortsatt ikke?</h2><p>Dette er den publiserte kunnskapspakken som følger saken. StemmeApp anbefaler ikke hvilket alternativ du bør velge.</p></div>
     <div class="grid" style="margin-top:1rem">${cards || `<article class="card"><p>Kunnskapsgrunnlaget finnes i VoteApp og blir synkronisert videre til denne siden.</p></article>`}</div>
   </div></section>
 
   <section id="kilder"><div class="wrap"><div class="card"><div class="label">Kilder</div><h2>${sourceCount ? `${esc(sourceCount)} journalførte kilder` : "Kildegrunnlag"}</h2>${renderSources(card)}</div></div></section>
 
-  <section><div class="wrap"><div class="card"><div class="label">Sporbarhet</div><h2>Publisert Deep Dive-versjon</h2><p class="deep-meta">Versjon: ${esc(issue.deepDive?.version || "—")}<br>Fryst: ${esc(fmtDate(issue.deepDive?.frozenAt))}<br>Hash: ${esc(issue.deepDive?.contentHash || "—")}</p>${issue.deepDive?.aiDisclosure ? `<p>${esc(issue.deepDive.aiDisclosure)}</p>` : ""}</div></div></section>
+  <section><div class="wrap"><div class="card"><div class="label">Sporbarhet</div><h2>Publisert Deep Dive-versjon</h2><p class="deep-meta">Versjon: ${esc(issue.deepDive?.version || "-")}<br>Fryst: ${esc(fmtDate(issue.deepDive?.frozenAt))}<br>Hash: ${esc(issue.deepDive?.contentHash || "-")}</p>${issue.deepDive?.aiDisclosure ? `<p>${esc(issue.deepDive.aiDisclosure)}</p>` : ""}</div></div></section>
 </main>
 <footer><div class="wrap"><p><strong>StemmeApp.no</strong> · Rådgivende innbyggerdeltakelse. Ikke et offentlig valgsystem.</p><p>Siden oppdateres automatisk fra den publiserte saken i VoteApp. Sist generert ${esc(new Date().toISOString())}.</p></div></footer>
 </body></html>`;
@@ -254,15 +254,15 @@ function casesIndexHtml(issues, participationConfig) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Publiserte saker i StemmeApp — spørsmål, kunnskapsgrunnlag, kilder og lenke til deltagelse.">
-  <meta property="og:title" content="Saker — StemmeApp.no">
+  <meta name="description" content="Publiserte saker i StemmeApp - spørsmål, kunnskapsgrunnlag, kilder og lenke til deltagelse.">
+  <meta property="og:title" content="Saker - StemmeApp.no">
   <meta property="og:description" content="Forstå spørsmålene, se Deep Dive og følg sakene videre.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${canonical}">
   <link rel="canonical" href="${canonical}">
   <link rel="icon" href="/favicon.png">
   <link rel="stylesheet" href="/saker/sak.css">
-  <title>Saker — StemmeApp.no</title>
+  <title>Saker - StemmeApp.no</title>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="/"><img src="/favicon.png" alt=""><span>StemmeApp.no</span></a><a href="https://voteapp.eu">Åpne VoteApp</a></div></header>
